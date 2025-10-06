@@ -67,11 +67,12 @@ console.log(somma)
 */
 const numeri3 = [12, 45, 33, 26.58, 74, 88, 99, 354, 121, 42]
 
-const numeriIncrementati = numeri3.map((num) => {
-    return numeri3 + num
-})
-console.log(numeriIncrementati)
+const numeriIncrementati = (array, n) => {
+    return array.map((valore) => valore + n)
+}
+const risultato = numeriIncrementati(numeri3, 5)
 
+console.log(risultato)
 
 /* ESERCIZIO 7 (map)
   Scrivi una funzione che, dato un array di stringhe, ritorni un nuovo array contenente le lunghezze delle rispettive stringhe dell'array di partenza
